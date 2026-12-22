@@ -29,6 +29,7 @@ jobs:
           echo '872651e212fa56c65a3e2229013f1dacbd29b0590a991b3780733ed45631dc93  portfolio.tar.gz' | sha256sum --check
           mkdir site
           tar -xzf portfolio.tar.gz -C site
+          cp -a updates/. site/
           install -m 644 armin-sadri-resume.pdf site/assets/resume/armin-sadri-resume.pdf
           for page in index.html hamta/index.html onboarding/index.html retention/index.html prototype/index.html assets/resume/armin-sadri-resume.pdf; do
             test -s "site/$page" || exit 1
