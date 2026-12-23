@@ -112,17 +112,14 @@
 }
 @media(max-width:380px){
  #portfolio-home #about .study-credentials h3{font-size:30px;line-height:36px}
- #portfolio-home #about .study-institutions{margin-inline:-8px}
 }
 @media(max-width:600px){
  #portfolio-home #about .study-credentials{--study-badge-size:44px}
+ #portfolio-home #about .study-institutions a{font-size:12px;line-height:16px}
  #portfolio-home #about .study-name{max-width:100%;overflow-wrap:anywhere}
 }
 @media(max-width:360px){
- #portfolio-home #about .study-institutions{
-  grid-template-columns:minmax(0,8fr) minmax(0,9fr) minmax(0,6fr) minmax(0,9fr) minmax(0,8fr);
-  margin-inline:-12px;
- }
+ #portfolio-home #about .study-institutions{margin-inline:-8px}
  #portfolio-home #about .study-name{letter-spacing:-.02em}
 }
 @media(min-width:761px) and (hover:hover) and (pointer:fine){
