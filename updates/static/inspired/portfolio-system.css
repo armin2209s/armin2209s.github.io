@@ -1,0 +1,285 @@
+/* Shared portfolio contract. Active homepage + case study; screenshot UI is separate. */
+@font-face{font-family:"Vaseline Extra";src:url("/assets/fonts/vaseline-extra/vaseline-extra.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Be Vietnam Pro";src:url("/assets/fonts/be-vietnam-pro/bevietnampro-regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Be Vietnam Pro";src:url("/assets/fonts/be-vietnam-pro/bevietnampro-medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Be Vietnam Pro";src:url("/assets/fonts/be-vietnam-pro/bevietnampro-semibold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
+:is(#portfolio-home,#portfolio-case-study){
+ --font-display:"Vaseline Extra",sans-serif;--font-text:"Be Vietnam Pro",sans-serif;
+ --text-label:14px;--text-body:16px;--text-small-heading:20px;--text-subheading:24px;--text-heading:48px;
+ --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;--space-6:24px;--space-7:28px;--space-8:32px;--space-10:40px;--space-12:48px;--space-14:56px;--space-16:64px;--space-18:72px;--space-20:80px;--space-24:96px;--space-30:120px;
+ font-family:var(--font-text);font-size:16px;font-weight:400;line-height:1.5;font-synthesis:none;
+}
+:is(#portfolio-home,#portfolio-case-study) :is(p,li,dt,dd,cite,figcaption,summary,a,button,td,th){font-family:var(--font-text)}
+:is(#portfolio-home,#portfolio-case-study) p{font-size:16px;line-height:1.5;font-weight:400;max-width:68ch}
+:is(#portfolio-home,#portfolio-case-study) :is(li,dt,dd,figcaption,cite){font-size:16px;line-height:1.5}
+:is(#portfolio-home,#portfolio-case-study) h1,:is(#portfolio-home,#portfolio-case-study) h2{font-family:var(--font-display);font-weight:400;letter-spacing:0}
+:is(#portfolio-home,#portfolio-case-study) h2{font-size:48px;line-height:1.15;margin-bottom:24px;max-width:28ch}
+:is(#portfolio-home,#portfolio-case-study) h3{font-family:var(--font-text);font-size:24px;line-height:1.25;font-weight:600;letter-spacing:0}
+:is(#portfolio-home,#portfolio-case-study) h4{font-family:var(--font-text);font-size:20px;line-height:1.3;font-weight:600;letter-spacing:0}
+:is(#portfolio-home,#portfolio-case-study) :is(button,summary,.figma-work,.contact-link,.about-nav-action,.back-link,.full-image-link,.footer-email,.about-email,.retention-project-action,.hero-read,.case-nav a,.confidence-route a){font-family:var(--font-text);font-size:14px;font-weight:400;line-height:1.4}
+:is(#portfolio-home,#portfolio-case-study) :is(.editorial-status,.project-topic,.retention-project-context,.cover-caption,.concept-sketch>span,.finding-count>span){font-family:var(--font-text);font-size:14px;line-height:1.5;font-weight:400}
+:is(#portfolio-home,#portfolio-case-study) :is(.scope-note,.gallery-hint,.supporting-body p,.map-key p,.decision-notes p,.screen-gallery figcaption span){font-size:16px;line-height:1.5}
+:is(#portfolio-home,#portfolio-case-study) :is(strong,b){font-weight:600}
+/* Navigation brand: one aligned click target, with the name in compact state. */
+:is(#portfolio-home,#portfolio-case-study) .nav-name{display:none;font:400 14px/1.4 var(--font-text);white-space:nowrap}
+#portfolio-home .cream-logo{width:auto;min-width:44px;gap:8px}
+:is(#portfolio-home,#portfolio-case-study) .nav-compact .nav-name{display:block}
+#portfolio-case-study .nav-brand{display:flex;align-items:center;gap:8px;min-width:0}
+#portfolio-case-study .nav-brand .portrait-logo{flex:none}
+:is(#portfolio-home,#portfolio-case-study) header.nav-display{height:64px}
+:is(#portfolio-home,#portfolio-case-study) .navbar-slot{height:64px;flex-basis:64px}
+:is(#portfolio-home,#portfolio-case-study) .nav-compact{max-width:480px;gap:16px;padding-inline:16px}
+:is(#portfolio-home,#portfolio-case-study) :is(.contact-link,.about-nav-action){padding:12px 16px}
+/* Homepage hero: keep the thirds, use exact type sizes and spacing tokens. */
+#portfolio-home .homepage.figma-home{--hero-name-size:80px;--hero-side:48px;--hero-body-size:16px}
+#portfolio-home .figma-identity h1{font-family:var(--font-display);font-size:var(--hero-name-size);line-height:1;font-weight:400}
+#portfolio-home .figma-personality{font-size:24px;line-height:32px;margin-top:32px;max-width:none}
+#portfolio-home .figma-identity .figma-underline{margin-top:12px}
+#portfolio-home .figma-details{gap:24px}
+#portfolio-home .figma-introduction{display:grid;gap:12px}
+#portfolio-home .figma-introduction p{margin:0;font-size:1rem;font-weight:400;line-height:1.5;text-wrap:pretty;overflow-wrap:break-word}
+#portfolio-home .hero-location{color:inherit}
+:is(#portfolio-home,#portfolio-case-study) .figma-work{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:16px 32px;gap:8px;border:0;border-radius:4px;background:#fff;color:#111;font-size:14px;line-height:1.4;text-decoration:none}
+#portfolio-home header.nav-display{padding-inline:48px;gap:24px}
+/* Homepage project and About hierarchy. */
+#portfolio-home .projects-section{padding:96px 40px 64px}
+#portfolio-home .projects-heading{gap:48px;padding-bottom:48px}
+#portfolio-home .projects-heading h2{font-size:60px;line-height:72px;margin:0}
+#portfolio-home .projects-heading>p{font-size:16px;padding-bottom:4px}
+#portfolio-home .project-summary h3{font-family:var(--font-display);font-size:36px;line-height:44px;font-weight:400;letter-spacing:0}
+#portfolio-home .project-study-featured .project-summary h3{font-size:48px;line-height:60px}
+#portfolio-home .project-summary{padding:32px}
+#portfolio-home .project-study-featured .project-summary{padding:48px}
+#portfolio-home .retention-project-hook{font-size:16px;line-height:1.5;margin:24px 0 16px;max-width:40ch}
+#portfolio-home .retention-project-action{font-size:14px;padding:12px 16px;gap:16px}
+#portfolio-home .project-summary-end{margin-top:32px;gap:24px}
+#portfolio-home .cover-words{font-family:var(--font-display);font-size:72px;font-weight:400;letter-spacing:0}
+#portfolio-home .hello-sticker span,#portfolio-home .hamta-paper span{font-family:var(--font-display);font-size:48px;font-weight:400;letter-spacing:0}
+#portfolio-home .bag-receipt text{font-family:var(--font-text)}
+#portfolio-home .bag-receipt-small{font-size:18px}
+#portfolio-home .bag-receipt-title{font-size:24px}
+#portfolio-home .project-topic{margin-bottom:12px}
+#portfolio-home .project-summary>p{margin-top:16px;font-size:16px}
+#portfolio-home .story-comic{padding:64px 48px}
+#portfolio-home .story-comic h2{font-size:48px;max-width:28ch;margin-bottom:40px}
+#portfolio-home .story-comic h3{font-family:var(--font-text);font-size:24px;margin-bottom:16px}
+#portfolio-home .story-comic .comic-grid p{font-size:16px;line-height:1.5}
+#portfolio-home .story-comic .comic-person{padding:16px;overflow:hidden;justify-content:flex-start}
+#portfolio-home .story-comic .story-portrait{display:block;width:100%;overflow:hidden;border-radius:16px}
+#portfolio-home .story-comic .comic-person .story-character{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 42%;max-width:none;margin:0}
+#portfolio-home .story-comic .comic-person figcaption{padding:24px 8px 8px}
+#portfolio-home .story-comic .comic-person .story-name{font-family:var(--font-text);font-size:24px;font-weight:500;line-height:1.25}
+#portfolio-home .story-comic .story-name span{font:400 16px/1.5 var(--font-text);margin-top:8px}
+#portfolio-home .story-comic :is(.comic-build,.comic-balance,.comic-explore){padding:32px}
+#portfolio-home .story-comic .comic-build p{max-width:60ch;padding-right:64px}
+#portfolio-home .story-comic .comic-build .story-loop{bottom:16px;right:24px}
+#portfolio-home .about-contact{gap:24px;margin-top:48px;padding-top:32px}
+#portfolio-home .about-contact p{font-size:16px;max-width:60ch}
+#portfolio-home .about-email{font-size:14px;padding:12px 0;gap:8px}
+/* Story cards size to their copy independently of the adjacent portrait. */
+#portfolio-home .story-comic .comic-grid{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);grid-template-rows:auto;gap:16px;align-items:start}
+#portfolio-home .story-comic .comic-person{grid-column:1;grid-row:1}
+#portfolio-home .story-comic .comic-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch;min-width:0}
+#portfolio-home .story-comic .comic-build{grid-column:1/-1;grid-row:auto;display:grid;grid-template-columns:minmax(0,1fr) 72px;column-gap:24px;align-items:start}
+#portfolio-home .story-comic .comic-build h3{grid-column:1/-1}
+#portfolio-home .story-comic .comic-build p{padding:0;max-width:60ch}
+#portfolio-home .story-comic .comic-build .story-loop{position:static;display:block;width:72px;height:48px;align-self:end;transform:rotate(28deg)}
+#portfolio-home .story-comic :is(.comic-balance,.comic-explore){grid-column:auto;grid-row:auto;display:block}
+#portfolio-home .story-comic .comic-cards h3{margin:0 0 16px}
+@media(min-width:1001px){
+ #portfolio-home .story-comic .comic-cards{grid-template-rows:auto auto auto}
+ #portfolio-home .story-comic :is(.comic-balance,.comic-explore){grid-row:2/4;display:grid;grid-template-rows:subgrid;row-gap:16px}
+ #portfolio-home .story-comic :is(.comic-balance,.comic-explore) h3{margin:0}
+}
+@media(min-width:601px) and (max-width:1000px){
+ #portfolio-home .story-comic .comic-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+ #portfolio-home .story-comic .comic-cards{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ #portfolio-home .story-comic .comic-grid,#portfolio-home .story-comic .comic-cards{grid-template-columns:minmax(0,1fr)}
+ #portfolio-home .story-comic .comic-build{grid-template-columns:minmax(0,1fr)}
+ #portfolio-home .story-comic .comic-build .story-loop{display:none}
+}
+/* Case-study typography follows the same hierarchy; app screenshots stay intact. */
+#portfolio-case-study .editorial-hero h1{font-size:60px;line-height:1.1;letter-spacing:0}
+#portfolio-case-study .editorial-hero .case-lead{font-size:16px;line-height:1.5;max-width:48ch;margin-top:24px}
+#portfolio-case-study .editorial-hero .editorial-status{font-size:14px;margin-top:24px}
+#portfolio-case-study .reading-column h2{font-size:48px;line-height:1.15;letter-spacing:0;margin-bottom:24px}
+#portfolio-case-study .reading-column .concept>h3{font-family:var(--font-text);font-size:30px;font-weight:500;line-height:1.25;letter-spacing:0;margin-bottom:24px}
+#portfolio-case-study .evidence-spread h3{font-size:24px}
+#portfolio-case-study .reading-column .evidence-quote p{font-size:24px;line-height:1.4;font-weight:500;max-width:48ch}
+#portfolio-case-study .reading-column .story-question{font-size:24px;line-height:1.4;max-width:45ch}
+#portfolio-case-study .finding-count>strong{font-family:var(--font-display);font-size:72px;font-weight:400;letter-spacing:0}
+#portfolio-case-study .confidence-route h3{font-size:24px}
+#portfolio-case-study .reading-column .supporting-body blockquote p{font-size:16px}
+#portfolio-case-study .release-list :is(dt,dd){font-size:16px;line-height:1.5}
+#portfolio-case-study .reading-column #next-test h2{font-family:var(--font-display);font-size:48px;font-weight:400}
+#portfolio-case-study .footer-signoff h2{font-size:36px}
+#portfolio-case-study .dialog-header h2{font-family:var(--font-text);font-size:18px;line-height:1.4;margin:0}
+#portfolio-case-study .screen-gallery figcaption strong{font-size:16px}
+#portfolio-case-study .distilled-test{font-size:16px;line-height:1.5;max-width:68ch}
+#portfolio-case-study .case-footer .footer-email{font-size:14px}
+#portfolio-case-study .study-facts{font-size:16px;margin-bottom:32px;padding-bottom:32px}
+#portfolio-case-study .reading-column p+p{margin-top:16px}
+/* Measured content spacing, including the expanded research tables. */
+#portfolio-case-study header.nav-display{padding-inline:48px}
+#portfolio-case-study .skip-link{padding:12px 16px}
+#portfolio-case-study .hero-invitation{gap:24px}
+#portfolio-case-study .reading-column .scope-note{margin-top:24px}
+#portfolio-case-study .supporting-detail{margin-top:24px}
+#portfolio-case-study .supporting-detail summary{padding:16px 24px;gap:16px}
+#portfolio-case-study .supporting-body{padding:0 24px 24px}
+#portfolio-case-study .supporting-body blockquote{padding-block:16px}
+#portfolio-case-study cite{margin-top:16px}
+#portfolio-case-study .fullmap{margin-top:32px}
+#portfolio-case-study .fullmap summary{padding:16px 24px}
+#portfolio-case-study .fullmap-body{padding:0 16px 24px}
+#portfolio-case-study .map-scroll{margin-top:16px}
+#portfolio-case-study table :is(th,td){padding:12px}
+#portfolio-case-study table.smap{border-spacing:8px}
+#portfolio-case-study .smap :is(th,td){padding:8px}
+#portfolio-case-study .smap .card{padding:12px;margin-bottom:8px;font-size:14px}
+#portfolio-case-study .card b,#portfolio-case-study .card.cut span{font:400 14px/1.5 var(--font-text)}
+#portfolio-case-study .card.cut span{margin-top:4px}
+#portfolio-case-study .screen-gallery figcaption{gap:8px}
+#portfolio-case-study .decision-notes>div{padding-top:16px}
+#portfolio-case-study .decision-notes h4{margin-bottom:12px}
+#portfolio-case-study .release-list{margin-top:24px}
+#portfolio-case-study .release-list>div{padding-block:16px;gap:24px}
+#portfolio-case-study .reading-column .distilled-test{margin-top:24px}
+#portfolio-case-study .case-footer{gap:32px}
+#portfolio-case-study :is(.back-link,.footer-email){gap:8px}
+#portfolio-case-study .dialog-close{padding-inline:16px}
+#portfolio-case-study .dialog-close span{font-size:24px}
+#portfolio-case-study .screen-compare{margin-bottom:16px}
+#portfolio-case-study .compare-option{padding:12px 8px;min-height:48px;font-weight:400}
+@media(min-width:1200px){#portfolio-home .homepage.figma-home{--hero-name-size:104px;--hero-side:80px}#portfolio-home .figma-personality{font-size:32px;line-height:40px;margin-top:48px}}
+@media(min-width:1440px){#portfolio-home .homepage.figma-home{--hero-side:96px}#portfolio-home .figma-personality{font-size:36px;line-height:44px}}
+@media(min-width:1600px){#portfolio-home .homepage.figma-home{--hero-name-size:128px}}
+@media(min-width:1900px){#portfolio-home .homepage.figma-home{--hero-name-size:152px;--hero-side:120px}}
+@media(max-width:1100px){#portfolio-home .cover-words{font-size:60px}#portfolio-home .project-study-featured .project-summary{padding:32px}}
+@media(max-width:900px){
+ #portfolio-case-study header.nav-display{padding-inline:24px}
+ #portfolio-home .homepage.figma-home{--hero-name-size:72px}
+ #portfolio-home .figma-personality{font-size:24px;margin-top:32px}
+ #portfolio-home header.nav-display{padding-inline:24px;gap:16px}
+ #portfolio-home .projects-section{padding:64px 24px 48px}
+ #portfolio-home .projects-heading{gap:24px;padding-bottom:32px}
+ #portfolio-home .projects-heading h2{font-size:48px;line-height:56px}
+ #portfolio-home .projects-grid{gap:32px 24px}
+ #portfolio-home .project-study-featured .project-summary h3{font-size:36px;line-height:44px}
+ #portfolio-home .project-summary{padding:24px}
+ #portfolio-home .story-comic{padding:64px 32px}
+ #portfolio-home .story-comic h2{font-size:36px}
+ #portfolio-case-study .editorial-hero h1{font-size:48px}
+ #portfolio-case-study .reading-column h2,#portfolio-case-study .reading-column #next-test h2{font-size:36px}
+ #portfolio-case-study .finding-count>strong{font-size:60px}
+}
+@media(max-width:600px){
+ #portfolio-case-study header.nav-display{padding-inline:16px}
+ #portfolio-case-study .hero-invitation{gap:16px}
+ #portfolio-case-study .release-list>div{gap:8px}
+ #portfolio-home .homepage.figma-home{--hero-name-size:48px}
+ #portfolio-home .figma-personality{margin-top:24px}
+ #portfolio-home .figma-details{gap:24px}
+ #portfolio-home header.nav-display{padding-inline:16px;gap:8px}
+ #portfolio-home :is(.contact-link,.about-nav-action){padding:12px}
+ #portfolio-home .projects-section{padding:48px 16px 40px}
+ #portfolio-home .projects-heading{padding:0 0 24px}
+ #portfolio-home .projects-heading h2{font-size:36px;line-height:44px}
+ #portfolio-home .projects-heading>p{margin-top:16px}
+ #portfolio-home .projects-grid{gap:32px}
+ #portfolio-home .project-summary,#portfolio-home .project-study-featured .project-summary{padding:24px}
+ #portfolio-home .project-summary h3,#portfolio-home .project-study-featured .project-summary h3{font-size:28px;line-height:36px}
+ #portfolio-home .cover-words{font-size:48px}
+ #portfolio-home .hello-sticker span,#portfolio-home .hamta-paper span{font-size:36px}
+ #portfolio-home .story-comic{padding:48px 24px}
+ #portfolio-home .story-comic h2{font-size:30px;margin-bottom:32px}
+ #portfolio-home .story-comic :is(.comic-build,.comic-balance,.comic-explore){padding:24px}
+ #portfolio-home .story-comic .comic-build p{padding:0}
+ #portfolio-home .story-comic .comic-person .story-character{max-width:none;aspect-ratio:4/5}
+ #portfolio-home .about-contact{margin-top:32px;padding-top:24px}
+ #portfolio-case-study .editorial-hero h1{font-size:36px}
+ #portfolio-case-study .reading-column h2,#portfolio-case-study .reading-column #next-test h2{font-size:30px}
+ #portfolio-case-study .reading-column .concept>h3{font-size:24px}
+ #portfolio-case-study .finding-count>strong{font-size:48px}
+ #portfolio-case-study .evidence-spread h3,#portfolio-case-study .confidence-route h3{font-size:20px}
+ #portfolio-case-study .reading-column .evidence-quote p,#portfolio-case-study .reading-column .story-question{font-size:20px}
+ #portfolio-case-study .footer-signoff h2{font-size:30px}
+}
+@media(min-width:380px) and (max-width:600px){#portfolio-home .homepage.figma-home{--hero-name-size:60px}}
+@media(max-width:480px){:is(#portfolio-home,#portfolio-case-study) .nav-compact .about-nav-action{display:none}:is(#portfolio-home,#portfolio-case-study) .nav-compact{gap:8px;padding-inline:12px}}
+/* Compact navigation: 8px within the brand, 16px between actions,
+   and 48px separating the brand from the actions (80px on desktop). */
+:is(#portfolio-home,#portfolio-case-study) header.nav-display.nav-compact{display:flex;justify-content:center;max-width:480px;gap:16px;padding-inline:16px}
+#portfolio-home .nav-compact .cream-logo,#portfolio-case-study .nav-compact .nav-brand{margin-right:32px;flex:none}
+@media(min-width:901px){
+ #portfolio-home .nav-compact .cream-logo,#portfolio-case-study .nav-compact .nav-brand{margin-right:64px}
+ :is(#portfolio-home,#portfolio-case-study) header.nav-display.nav-compact{width:max-content;max-width:calc(100% - 48px);padding-inline:24px;justify-content:flex-start}
+ /* Remove the logo artwork's transparent side bearings for optical balance. */
+ #portfolio-home .nav-compact .cream-logo>svg{margin-inline:-4px}
+ #portfolio-case-study .nav-compact .nav-brand .portrait-logo{margin-inline:-4px}
+}
+@media(max-width:480px){
+ :is(#portfolio-home,#portfolio-case-study) header.nav-display.nav-compact{width:calc(100% - 24px);gap:8px;padding-inline:12px}
+ #portfolio-home .nav-compact .cream-logo,#portfolio-case-study .nav-compact .nav-brand{margin-right:40px}
+}
+/* Approved mobile hero: identity, character, introduction, then work. */
+@media(max-width:600px){
+ #portfolio-home .homepage.figma-home{--hero-name-size:72px}
+ #portfolio-home .figma-home .figma-composition{margin-inline:16px;padding:32px 0 48px;grid-template-columns:minmax(0,1fr);gap:16px;align-content:start;align-items:start;flex:0 0 auto}
+ #portfolio-home .figma-identity{grid-column:1;grid-row:1}
+ #portfolio-home .figma-identity h1{white-space:nowrap}
+ #portfolio-home .figma-personality{font-size:24px;line-height:32px;margin-top:24px;white-space:normal}
+ #portfolio-home .figma-underline{display:none}
+ #portfolio-home .figma-portrait{grid-column:1;grid-row:2;width:min(76%,304px);height:auto;margin:0;justify-self:center;align-self:center}
+ #portfolio-home .figma-portrait img{width:100%;height:auto}
+ #portfolio-home .figma-details{grid-column:1;grid-row:3;width:100%;max-width:none;gap:16px}
+ #portfolio-home .figma-introduction{width:100%;gap:12px}
+ #portfolio-home .figma-introduction p{width:auto;max-width:68ch}
+ :is(#portfolio-home,#portfolio-case-study) .figma-work{min-height:48px;padding:12px 24px}
+ #portfolio-home .figma-button-arrow{display:none}
+ #portfolio-home .figma-home header.nav-display :is(.contact-link,.about-nav-action){min-height:44px;padding:12px 16px}
+ #portfolio-home .figma-home header.nav-display:not(.nav-compact) .cream-logo>svg{width:32px;height:40px}
+}
+@media(max-width:379px){#portfolio-home .homepage.figma-home{--hero-name-size:60px}}
+@media(max-width:359px){#portfolio-home .homepage.figma-home{--hero-name-size:48px}}
+@media(max-width:600px) and (max-height:600px){
+ #portfolio-home .figma-home .figma-composition{padding-top:16px}
+ #portfolio-home .figma-details{gap:16px}
+}
+#portfolio-home .figma-personality .design-highlight{color:#fff}
+/* Retain the approved mobile card silhouette after removing its action button. */
+@media(max-width:600px){
+ #portfolio-home .project-retention{border-radius:29px}
+}
+@media(min-width:901px){
+ #portfolio-home .figma-home header.nav-display:not(.nav-compact){padding-inline:var(--hero-side)}
+}
+/* User-approved 12px exception for the playful character cursor label. */
+#portfolio-home .designer-cursor{position:fixed;top:0;left:0;z-index:150;pointer-events:none;opacity:0;color:#111}
+#portfolio-home .designer-cursor>svg{display:block;fill:#ebc640;stroke:#111;stroke-width:1.5;stroke-linejoin:round}
+#portfolio-home .designer-cursor>span{position:absolute;top:28px;left:16px;padding:8px;border:0;border-radius:4px;background:#ebc640;color:#111;box-shadow:0 4px 8px rgb(17 17 17 / .2);font:400 12px/1.4 "Be Vietnam Pro",sans-serif;white-space:nowrap}
+#portfolio-home .designer-cursor.label-left>span{left:auto;right:0}
+@media(hover:hover) and (pointer:fine) and (min-width:601px){
+ #portfolio-home .hero-designer-active{cursor:none}
+ #portfolio-home .designer-cursor.is-visible{opacity:1}
+}
+@media(prefers-reduced-motion:no-preference){#portfolio-home .designer-cursor{transition:opacity 120ms ease-out}}
+@media(max-width:600px){
+ #portfolio-home .figma-personality .jokes-highlight{position:relative;display:inline-block}
+ #portfolio-home .figma-personality .jokes-highlight::after{content:"";position:absolute;right:0;bottom:-12px;width:80px;height:8px;background:url("/static/inspired/art/figma-hero/underline.svg") center/100% 100% no-repeat;pointer-events:none}
+}
+
+/* Approved Hero V7: content-sized mobile hero and visible keyboard focus. */
+@media(max-width:600px){#portfolio-home .homepage.figma-home{min-height:0}}
+:is(#portfolio-home,#portfolio-case-study) .figma-work:focus-visible{outline:2px solid #111;outline-offset:4px}
+
+/* Desktop hero: two related groups with a clear gap between them. */
+@media(min-width:901px){
+ #portfolio-home .figma-home .figma-intro{position:absolute;left:0;top:calc(var(--hero-height) / 3 - var(--hero-nav-height) - var(--hero-name-size) * .7);display:flex;flex-direction:column;gap:var(--space-30);z-index:2}
+ #portfolio-home .figma-home .figma-identity,#portfolio-home .figma-home .figma-details{position:relative;left:auto;top:auto}
+ #portfolio-home .figma-home .figma-personality{margin-top:24px}
+ #portfolio-home .figma-home .figma-underline{position:absolute;top:100%;left:0}
+ #portfolio-home .figma-home .figma-details{gap:16px}
+}

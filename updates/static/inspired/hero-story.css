@@ -1,0 +1,49 @@
+/* Compact opening argument, using the homepage's palette and exact type scale. */
+#portfolio-case-study .case-hero.story-hero{padding:40px 40px 48px}
+#portfolio-case-study .story-hero .hero-stage{grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:64px;align-items:center}
+#portfolio-case-study .story-hero h1{font-size:60px;line-height:72px;text-wrap:initial;max-width:none}
+#portfolio-case-study .story-hero .case-lead{max-width:52ch;margin-top:24px}
+#portfolio-case-study .story-hero .editorial-status{margin-top:16px;line-height:20px}
+#portfolio-case-study .hero-examples{position:relative;display:flex;flex-direction:column;gap:16px;min-width:0}
+#portfolio-case-study .hero-example{margin:0;overflow:hidden;border:1px solid var(--ink);border-radius:var(--space-2);background:#fff}
+#portfolio-case-study .hero-example figcaption{padding:12px 16px;background:var(--paper);color:var(--ink);font:400 14px/20px var(--font-text);border-bottom:1px solid var(--ink)}
+#portfolio-case-study .hero-example-current{width:100%;align-self:flex-start}
+#portfolio-case-study .hero-price-crop{aspect-ratio:786/160;overflow:hidden;background:#fff}
+#portfolio-case-study .hero-price-crop img{display:block;width:100%;height:100%;object-fit:cover}
+#portfolio-case-study .hero-example-current .hero-price-crop img{object-position:center top}
+#portfolio-case-study .hero-example-current .hero-price-crop img{transform:translate(2.16285%,-6.875%)}
+#portfolio-case-study .hero-example-proposed .hero-price-crop img{object-position:center bottom}
+#portfolio-case-study .hero-example-proposed{width:100%;align-self:flex-end}
+#portfolio-case-study .hero-change-arrow{display:block;align-self:center;flex-shrink:0;width:32px;height:40px;fill:none;stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#portfolio-case-study .hero-examples .hero-example-note{margin:0;font:400 16px/24px var(--font-text);max-width:44ch}
+#portfolio-case-study .hero-phone-gallery{display:none}
+@media(min-width:1101px){
+ #portfolio-case-study .story-hero .hero-examples{display:none}
+ #portfolio-case-study .hero-phone-gallery{display:block;position:relative;height:432px;min-width:0}
+ #portfolio-case-study .hero-phone-pair{position:absolute;inset:0;left:0;transform:none;width:100%;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:24px;padding:0;margin:0;border:0;background:transparent}
+ #portfolio-case-study .story-hero .hero-phone-pair .store-phone-figure{width:176px;max-width:100%;margin:0;justify-self:center}
+ #portfolio-case-study .hero-phone-static{display:block;width:100%}
+ #portfolio-case-study .hero-phone-connector{position:absolute;left:50%;top:44%;transform:translateX(-50%);width:48px;height:40px;fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+ #portfolio-case-study :is(.hero-phone-pair,.onboarding-phone-pair) .iphone-shell{padding:4px;border-width:3px;border-radius:32px}
+ #portfolio-case-study :is(.hero-phone-pair,.onboarding-phone-pair) .iphone-display{border-radius:24px}
+ #portfolio-case-study :is(.hero-phone-pair,.onboarding-phone-pair) :is(.iphone-top,.iphone-bottom){height:16px}
+ #portfolio-case-study :is(.hero-phone-pair,.onboarding-phone-pair) .iphone-notch{height:12px;border-radius:0 0 8px 8px}
+ #portfolio-case-study :is(.hero-phone-pair,.onboarding-phone-pair) .iphone-side-buttons{left:-6px;top:80px;height:24px}
+ #portfolio-case-study :is(.hero-phone-pair,.onboarding-phone-pair) .iphone-side-buttons::before{top:32px;height:32px}
+ #portfolio-case-study :is(.hero-phone-pair,.onboarding-phone-pair) .iphone-shell::after{right:-6px;top:96px;height:40px}
+}
+@media(max-width:1100px){
+ #portfolio-case-study .story-hero .hero-stage{grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px}
+ #portfolio-case-study .story-hero h1{font-size:48px;line-height:56px}
+}
+@media(max-width:900px){
+ #portfolio-case-study .case-hero.story-hero{padding:32px 24px 40px}
+ #portfolio-case-study .story-hero .hero-stage{grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:24px;align-items:start}
+ #portfolio-case-study .story-hero h1{font-size:40px;line-height:48px}
+}
+@media(max-width:700px){
+ #portfolio-case-study .story-hero .hero-stage{display:flex;flex-direction:column;align-items:stretch;gap:32px}
+ #portfolio-case-study .story-hero h1{font-size:36px;line-height:44px}
+ #portfolio-case-study .hero-examples{width:100%;max-width:440px;align-self:center}
+}
+@media(max-width:600px){#portfolio-case-study .case-hero.story-hero{padding:24px 16px 32px}}

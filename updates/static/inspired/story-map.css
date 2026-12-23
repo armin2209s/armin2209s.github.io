@@ -1,0 +1,62 @@
+#portfolio-case-study .research-story-map>summary{padding:16px 56px 16px 24px;font:500 16px/24px var(--font-text);min-height:56px}
+#portfolio-case-study .research-story-map .fullmap-body{padding:24px}
+#portfolio-case-study .research-story-map .story-map-intro{font:400 16px/24px var(--font-text);max-width:52ch}
+#portfolio-case-study .research-story-map .map-scroll{margin-top:24px;padding-bottom:8px;scrollbar-width:auto;scrollbar-color:#394d43 var(--paper)}
+#portfolio-case-study .research-story-map .map-scroll:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+#portfolio-case-study .story-table{width:100%;min-width:1280px;table-layout:fixed;border-collapse:separate;border-spacing:0;font:400 16px/24px var(--font-text)}
+#portfolio-case-study .story-release-column{width:144px}
+#portfolio-case-study .story-table :is(th,td){padding:24px 12px;vertical-align:top;border:0;border-bottom:1px solid #9bbbaa}
+#portfolio-case-study .story-table thead th{padding:16px 12px;background:#cee0d5;color:var(--ink);font:200 16px/24px "Be Vietnam Pro Journey",var(--font-text);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);text-wrap:balance}
+#portfolio-case-study .story-table tbody th{position:sticky;left:0;z-index:1;background:var(--paper);font:200 14px/21px "Be Vietnam Pro Journey",var(--font-text);border-right:1px solid #9bbbaa}
+#portfolio-case-study .story-table thead th:first-child{position:sticky;left:0;z-index:2;font:200 14px/21px "Be Vietnam Pro Journey",var(--font-text)}
+#portfolio-case-study .story-card{position:relative;padding:12px;margin:0;border:1px solid #9bbbaa;border-radius:4px;font:400 16px/24px var(--font-text);text-wrap:pretty;overflow-wrap:break-word}
+#portfolio-case-study .story-card+.story-card{margin-top:12px}
+#portfolio-case-study .story-card.prioritised{background:#cee0d5;border-color:#9bbbaa}
+#portfolio-case-study .story-card.opt{border:1px dashed #394d43;background:transparent}
+#portfolio-case-study .story-id{display:block;margin-bottom:8px;font:400 14px/21px var(--font-text);color:#394d43}
+#portfolio-case-study .story-card.cut{color:#394d43;background:transparent}
+#portfolio-case-study .story-card.cut>span:not(.story-id){display:block;margin-top:12px;font:400 14px/21px var(--font-text)}
+#portfolio-case-study .research-story-map .story-planning-details{margin-top:24px;max-width:none;border:0;border-radius:0}
+#portfolio-case-study .story-planning-details>summary{padding:16px 48px 16px 0;min-height:56px}
+#portfolio-case-study .research-story-map>summary:focus-visible,
+#portfolio-case-study .story-planning-details>summary:focus-visible{outline:2px solid var(--ink);outline-offset:-4px;border-radius:8px}
+#portfolio-case-study .story-planning-details>.supporting-body{padding:8px 0 0}
+#portfolio-case-study .story-cut-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+#portfolio-case-study .story-cut-list h3{margin:0 0 12px;font:200 14px/21px "Be Vietnam Pro Journey",var(--font-text)}
+#portfolio-case-study .story-planning-details .story-planning-note{margin-top:24px;font:400 16px/24px var(--font-text);color:#394d43;max-width:52ch}
+#portfolio-case-study :is(.story-mobile,.story-mobile-hint){display:none}
+/* Follow one stage across planned releases, matching the journey map. */
+@media(hover:hover) and (pointer:fine){
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(2):hover) tbody td:nth-child(2){background:rgb(206 224 213 / .4)}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(2):hover) thead th:nth-child(2){background:#9bbbaa}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(3):hover) tbody td:nth-child(3){background:rgb(206 224 213 / .4)}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(3):hover) thead th:nth-child(3){background:#9bbbaa}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(4):hover) tbody td:nth-child(4){background:rgb(206 224 213 / .4)}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(4):hover) thead th:nth-child(4){background:#9bbbaa}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(5):hover) tbody td:nth-child(5){background:rgb(206 224 213 / .4)}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(5):hover) thead th:nth-child(5){background:#9bbbaa}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(6):hover) tbody td:nth-child(6){background:rgb(206 224 213 / .4)}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(6):hover) thead th:nth-child(6){background:#9bbbaa}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(7):hover) tbody td:nth-child(7){background:rgb(206 224 213 / .4)}
+ #portfolio-case-study .research-story-map .story-table:has(tr>:nth-child(7):hover) thead th:nth-child(7){background:#9bbbaa}
+}
+@media(max-width:700px){
+ #portfolio-case-study .research-story-map{max-width:640px}
+ #portfolio-case-study .research-story-map[open]{position:static;left:auto;transform:none;width:100%;max-width:640px}
+ #portfolio-case-study .research-story-map>summary{padding-left:16px;padding-right:48px}
+ #portfolio-case-study .research-story-map .fullmap-body{padding:16px}
+ #portfolio-case-study :is(.story-desktop,.story-desktop-hint){display:none}
+ #portfolio-case-study :is(.story-mobile,.story-mobile-hint){display:block}
+ #portfolio-case-study .story-mobile{margin-top:24px}
+ #portfolio-case-study .story-mobile-stage{border-top:1px solid #9bbbaa}
+ #portfolio-case-study .story-mobile-stage:last-child{border-bottom:1px solid #9bbbaa}
+ #portfolio-case-study .story-mobile-stage>summary{position:relative;display:flex;justify-content:flex-start;align-items:center;gap:12px;padding:16px 32px 16px 0;min-height:56px;font:200 16px/24px "Be Vietnam Pro Journey",var(--font-text);list-style:none;cursor:pointer}
+ #portfolio-case-study .story-mobile-stage>summary::-webkit-details-marker{display:none}
+ #portfolio-case-study .story-mobile-stage>summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font:400 24px/24px var(--font-text)}
+ #portfolio-case-study .story-mobile-stage[open]>summary::after{content:"−"}
+ #portfolio-case-study .story-mobile-position{flex:none;font:400 14px/21px var(--font-text);color:#394d43}
+ #portfolio-case-study .story-mobile-stage>summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+ #portfolio-case-study .story-stage-body{display:grid;gap:24px;padding-bottom:24px}
+ #portfolio-case-study .story-stage-body h3{margin:0 0 12px;font:200 14px/21px "Be Vietnam Pro Journey",var(--font-text)}
+ #portfolio-case-study .story-cut-list{grid-template-columns:minmax(0,1fr)}
+}

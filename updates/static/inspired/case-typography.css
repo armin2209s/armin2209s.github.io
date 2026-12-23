@@ -1,0 +1,50 @@
+/* TGTG: two weight steps between quiet labels (200), body (400) and emphasis (600). */
+#portfolio-case-study :is(.reading-column,.onboarding-original-flow) p.case-design-question{
+  max-width:52ch;
+  margin:var(--space-8) 0 0;
+  font-size:var(--text-small-heading);
+  font-weight:600;
+  line-height:28px;
+  text-wrap:pretty;
+}
+@media(max-width:600px){
+  #portfolio-case-study :is(.reading-column,.onboarding-original-flow) p.case-design-question{margin-block-start:var(--space-6)}
+}
+
+#portfolio-case-study.case-study :is(.hero-example figcaption,.store-comparison-board figcaption,.store-comparison-head > span,.store-phone-gallery figcaption){color:#555}
+
+#portfolio-case-study :is(.reading-column,.onboarding-context,.onboarding-original-flow,.onboarding-chapter) h2.case-section-title,
+#portfolio-case-study .reading-column #next-test h2.case-section-title{width:fit-content;max-width:100%;padding:16px 24px;border:1px solid var(--ink);border-radius:0;background:#fff;font:400 36px/44px var(--font-display);letter-spacing:0;margin:0 0 24px;text-wrap:balance}
+@media(max-width:600px){
+ #portfolio-case-study :is(.reading-column,.onboarding-context,.onboarding-original-flow,.onboarding-chapter) h2.case-section-title,
+ #portfolio-case-study .reading-column #next-test h2.case-section-title{padding:16px;font-size:32px;line-height:40px}
+}
+#portfolio-case-study :is(strong,b){font-weight:600}
+#portfolio-case-study .reading-column :is(h3,h4,h5){font-weight:600}
+#portfolio-case-study :is(.supporting-detail,.fullmap)>summary{font-weight:400}
+#portfolio-case-study .review-methods .methods-lead,
+#portfolio-case-study .test-flow-action strong,
+#portfolio-case-study .screen-callouts strong,
+#portfolio-case-study .journey-scenario strong,
+#portfolio-case-study .research-journey-map .journey-evidence strong,
+#portfolio-case-study .screen-dialog .dialog-header h2,
+#portfolio-case-study .screen-dialog .compare-option[aria-pressed="true"]{font-weight:600}
+/* Preserve the single-weight display face and the deliberately quiet comparison labels. */
+#portfolio-case-study .reading-column :is(.concept-featured>h3,.test-flow-question h3,.store-description-label,.store-value-change>h4){font-weight:400}
+#portfolio-case-study .reading-column :is(.story-stage-body h3,.story-cut-list h3){font-weight:200}
+#portfolio-case-study :is(.supporting-detail,.fullmap):focus-within{--disclosure-border:var(--ink)}
+@media(hover:hover) and (pointer:fine){
+ #portfolio-case-study :is(.supporting-detail,.fullmap):hover{--disclosure-border:var(--ink)}
+}
+@media(prefers-reduced-motion:no-preference){
+ #portfolio-case-study :is(.supporting-detail,.fullmap),
+ #portfolio-case-study .supporting-concepts .concept-screens>summary,
+ #portfolio-case-study .supporting-concepts .concept-screens>.supporting-body{transition:border-color 160ms ease-out}
+}
+/* One disclosure indicator across section accordions and mobile map stages. */
+#portfolio-case-study details>summary{position:relative}
+#portfolio-case-study details>summary::before{content:none}
+#portfolio-case-study details:is(.supporting-detail,.fullmap,.journey-mobile-stage,.story-mobile-stage)>summary::after{content:"";position:absolute;right:16px;top:50%;width:24px;height:24px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;transform:translateY(-50%) rotate(0deg);transition:transform 200ms cubic-bezier(.16,1,.3,1);pointer-events:none}
+#portfolio-case-study details:is(.supporting-detail,.fullmap,.journey-mobile-stage,.story-mobile-stage)[open]:not([data-closing])>summary::after{content:"";transform:translateY(-50%) rotate(180deg)}
+#portfolio-case-study :is(.journey-mobile-stage,.story-mobile-stage)>summary::after{right:0}
+@media(prefers-reduced-motion:reduce){#portfolio-case-study details:is(.supporting-detail,.fullmap,.journey-mobile-stage,.story-mobile-stage)>summary::after{transition:none}}
